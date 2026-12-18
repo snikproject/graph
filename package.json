@@ -28,7 +28,7 @@
 	"devDependencies": {
 		"typedoc": "0.28",
 		"typedoc-plugin-merge-modules": "7",
-		"typescript": "6",
+		"typescript": "7",
 		"vite": "npm:@voidzero-dev/vite-plus-core@8",
 		"vitest": "5",
 		"vite-plus": "1"
