@@ -6,32 +6,32 @@
 	"type": "module",
 	"homepage": "https://github.com/snikproject/graph#readme",
 	"dependencies": {
-		"@types/cytoscape": "^3.21.9",
-		"@types/micromodal": "^0.7.0",
-		"@types/node": "^26.6.6",
-		"@types/stats": "^0.16.30",
-		"cytoscape": "^3.35.0",
-		"cytoscape-context-menus": "^4.2.1",
-		"cytoscape-euler": "^1.2.4",
-		"cytoscape-svg": "^0.4.0",
-		"fuse.js": "^7.5.0",
-		"golden-layout": "^2.6.0",
-		"hotkeys-js": "^4.0.8",
-		"loglevel": "^1.9.2",
-		"micromodal": "^0.7.0",
-		"notyf": "^3.10.0",
-		"oxigraph": "^0.5.13",
-		"spin.js": "^4.1.2",
-		"stats.js": "^0.17.0",
-		"tippy.js": "^6.3.7"
+		"@types/cytoscape": "3",
+		"@types/micromodal": "0.7",
+		"@types/node": "26",
+		"@types/stats": "0.16",
+		"cytoscape": "3",
+		"cytoscape-context-menus": "4",
+		"cytoscape-euler": "1",
+		"cytoscape-svg": "0.4",
+		"fuse.js": "7",
+		"golden-layout": "2",
+		"hotkeys-js": "4",
+		"loglevel": "1",
+		"micromodal": "0.7",
+		"notyf": "3",
+		"oxigraph": "0.5",
+		"spin.js": "4",
+		"stats.js": "0.17",
+		"tippy.js": "6"
 	},
 	"devDependencies": {
-		"typedoc": "^0.28.20",
-		"typedoc-plugin-merge-modules": "^7.0.0",
-		"typescript": "^6.0.3",
-		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
-		"vitest": "5.1.0",
-		"vite-plus": "1.7.0"
+		"typedoc": "0.28",
+		"typedoc-plugin-merge-modules": "7",
+		"typescript": "6",
+		"vite": "npm:@voidzero-dev/vite-plus-core@8",
+		"vitest": "5",
+		"vite-plus": "1"
 	},
 	"keywords": [
 		"graph",
@@ -74,7 +74,7 @@
 	],
 	"license": "GPLv3",
 	"overrides": {
-		"vite": "npm:@voidzero-dev/vite-plus-core@8.3.8000",
-		"vitest": "5.1.0"
+		"vite": "npm:@voidzero-dev/vite-plus-core@8",
+		"vitest": "5"
 	}
 }
